@@ -1,0 +1,8 @@
+activos internacionales:
+https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?sector=4&accion=consultarCuadro&idCuadro=CF169&locale=es
+
+tipo de cambio:
+https://www.banxico.org.mx/SieInternet/consultarDirectorioInternetAction.do?sector=6&accion=consultarCuadro&idCuadro=CF102&locale=es
+
+balanza comercial de productos no petroleros
+inegi

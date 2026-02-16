@@ -1,0 +1,35 @@
+# R session files
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio files
+.Rproj.user/
+*.Rproj.user
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# Cache folders
+cache/
+.Rcache/
+
+# Quarto / R Markdown cache
+*_cache/
+*_files/
+
+# Archivos grandes accidentales
+*.zip
+*.tar.gz
+*.rds
+*.Rds
+*.rda
+*.Rda
